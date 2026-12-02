@@ -1,0 +1,389 @@
+/* پشت صخنه که مهمه و کاربران نمی بینن */
+
+html {
+    line-height: 1.15;
+    -webkit-text-size-adjust: 100%;
+}
+
+/* کل صفحه رو در بر می گیره */
+
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color:rgb(231, 158, 49);
+    color:rgb(41, 0, 0);
+    margin: 0;
+}
+
+/* بر روی کل لینک ها استایل یکجا میده */
+a{
+    display:flex;
+    background-color:hsl(34, 100%, 11%);
+    color:azure;
+    text-decoration:none;
+    border:10px hsl(34, 100%, 11%) ridge;
+    border-radius: 10px;
+    padding: 15px 10px;
+}
+
+a:hover{
+    color:rgb(250, 209, 161);
+}
+
+a:active{
+    color:brown;
+}
+
+/* اجزای header رو استایل میده */
+
+#title-weib{
+    display:flex;
+    justify-content: space-around;
+    justify-content: center;
+    font:bold 20px arial;
+    gap:15px;
+    padding-top: 30px;
+    white-space:nowrap;
+}
+
+#logo-header img{
+    display: flex;
+    width: 120px;
+    height:120px;
+    display: block;
+    object-fit:cover;
+    border: 10px hsl(34, 100%, 11%) ridge;
+    border-radius: 100px;
+    background-color:hsl(34, 100%, 11%);
+}
+
+#title-weib mark{
+    font:bold 20px;
+    background-color:rgb(31, 17, 3);
+    color:rgb(231, 158, 86);
+    padding: 7px;
+    border: 12px rgb(31, 17, 3) ridge;
+    border-radius: 12px;
+}
+
+/* ۱. تراز کردن عمودی لوگو و لینک‌ها در یک خط صاف */
+
+header .jaba-header {
+    display: flex;
+    justify-content: space-around; /* لوگو در یک سمت و لیست لینک‌ها در سمت دیگر */
+    align-items: center;            /* هم‌تراز کردن عمودی لوگو و لینک‌ها */
+    padding: 40px 50px;             /* ایجاد فاصله تمیز از لبه‌های راست و چپ صفحه */
+    padding-top:100px;
+}
+
+/* ۲. تنظیم لیست لینک‌ها (ul.link-header) برای چیدمان افقی و فاصله‌گذاری */
+.jaba-header ul.link-header {
+    display: flex;
+    gap: 100px;                      /* فاصله منظم ۳۵ پیکسلی بین گزینه‌ها */
+}
+
+
+/* استایل دادن به لینک ها / بوردر */
+
+header .jaba-header ul.link-header a{
+    border:10px hsl(34, 100%, 11%) ridge;
+    background-color:hsl(34, 100%, 11%) ;
+    border-radius:10px;
+}
+
+.img1-header{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:20px;
+    
+}
+
+.img-header{
+    border:10px hsl(34, 100%, 11%) ridge;
+    padding:3px;
+    border-radius:12px;
+}
+
+.img-header img{
+    width:200px;
+    height:300px;
+    padding:3px;
+    border-radius:10px;
+}
+
+/* استایل دهی به دو لینک پایین عکس ها header */
+
+.link-2{
+    display:flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top:30px;
+    margin-bottom:50px;
+}
+
+.link-2 #link_2 {
+    display:flex;
+    padding:12px;
+}
+
+/* titile main استایل دهی به */
+
+#titile1-main{
+    text-align: center;
+    padding-top:30px;
+}
+
+/* استایل دادن به نمونه کار ها در بخش main */
+
+.img-main{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 30px 20px;
+}
+
+#img2-main {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#img2-main img{
+    width:200px;
+    height: 200px;
+    margin-top: 10px;
+    margin-bottom: -50px;
+    object-fit: contain;
+}
+
+#img2-main h4{
+    padding-top:0;
+    margin-top:0;
+}
+
+#img2-main {
+    border:12px rgb(84, 42, 0) ridge;
+    border-radius: 12px;
+    background-color:rgb(240, 154, 35)
+}
+
+.img-main h1{
+    margin-top: 0;
+}
+
+/* شروع بخش استایل دهی به footer: */
+
+.footer{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 1240px;
+    height: 2200px;
+    border: 12px rgb(84, 42, 0) ridge;
+    background-color: rgb(84, 42, 0);
+    color:aliceblue;
+    margin-top: 100px;
+    margin-right: 0;
+    line-height: 40px;
+}
+
+/* بخش استایل دادن به سر عنوان های ورودی ها مون */
+
+#footer-1{
+    border: 10px rgb(84, 42, 0) ridge;
+    text-align: center;
+    padding: 10px;
+    margin: 30px auto;
+}
+
+
+#footer-2 h3{
+    border: 12px rgb(84, 42, 0) ridge;
+    width: 500px;
+    text-align: center;
+    padding: 10px;
+    margin: 30px;
+    margin-right:400px;
+    margin-left: 500px;
+}
+
+/*  بخش استایل دادن به قالب ها */
+
+.footer-name input{
+    display: block;
+    padding: 5px;
+    margin:1px auto;
+    margin-top:10px;
+    background-color: rgb(231, 158, 49);
+    border: 7px rgb(84, 42, 0) ridge;
+    font-size: 20px;
+}
+
+.footer-name input:hover{
+    color:rgb(249, 249, 249);
+}
+
+.footer-name label{
+    font-size: 20px;
+}
+
+.footer-name label{
+    font: bold 20px arial;
+}
+/* استایل دهی به بخش کدام خدمات را نیاز دارین */
+
+#footer-2 select{
+    padding: 5px;
+    margin:1px auto;
+    margin-top:10px;
+    background-color: rgb(231, 158, 49);
+    border: 7px rgb(84, 42, 0) ridge;
+    font-size: 20px;
+}
+
+#footer-2 select:hover{
+    color:azure;
+}
+
+
+/* استایل دادن به بخش در طراحی تان از کدام رنگ الهام بگیرم: */
+
+#footer-2 [type="color"] {
+    padding: 1px;
+    margin:1px auto;
+    margin-top: 0;
+    background-color: rgb(231, 158, 49);
+    border: 7px rgb(84, 42, 0) ridge;
+    font-size: 20px;
+    width: 100px;
+    height: 30px;
+}
+
+/* استایل دادن به یخش اگر نمونه ایی دارین بفرستین برای نمونه گیری */
+
+#footer-2 [type="file"] {
+    padding: 10px;
+    margin:10px auto;
+    margin-top:10px;
+    background-color: rgb(231, 158, 49);
+    border: 7px rgb(84, 42, 0) ridge;
+    font: bold 15px arial;
+    color:black
+}
+
+#footer-2 [type="file"]:hover{
+    color:azure;
+}
+/* استایل دادن به بخش تاریخ: */
+
+#footer-2 [type="date"] {
+    padding: 5px;
+    margin:10px auto;
+    margin-top:10px;
+    background-color: rgb(231, 158, 49);
+    border: 7px rgb(84, 42, 0) ridge;
+    font: bold 15px arial;
+    color:black;
+}
+
+#footer-2 [type="date"]:hover{
+    color:azure;
+}
+/* استایل دادن به بخش ایمیل: */
+
+#footer-1 label{
+    display: block;
+    padding: 5px;
+    margin: 10px auto;
+    margin-top:10px;
+    margin-left: 12px;
+    background-color: rgb(84, 42, 0);
+    border: 7px rgb(84, 42, 0) ridge;
+    font: bold 15px arial;
+    color:rgb(255, 255, 255);
+}
+
+#footer-1 input{
+    padding: 5px;
+    margin:10px auto;
+    margin-top:10px;
+    background-color: rgb(231, 158, 49);
+    border: 7px rgb(84, 42, 0) ridge;
+    font: bold 15px arial;
+    color:black;
+}
+
+#footer-1 input:hover{
+    color:azure;
+}
+
+/* استایل دادن به بخش سابمیت */
+
+#submit{
+    padding: 8px;
+    margin:10px auto;
+    margin-top:10px;
+    background-color: rgb(84, 42, 0) ;
+    border: 7px rgb(84, 42, 0) ridge;
+    font: bold 20px arial;
+    color:rgb(255, 255, 255);
+}
+
+#submit label{
+    padding: 8px;
+    margin: 10px auto;
+    margin-top: 10px;
+    background-color: rgb(84, 42, 0) ;
+    border: 7px rgb(84, 42, 0) ridge;
+    font: bold 20px arial;
+    color:rgb(255, 255, 255); 
+}
+
+#submit input{
+    padding: 8px;
+    margin: 10px auto;
+    margin-top: 10px;
+    background-color: rgb(231, 158, 49) ;
+    border: 7px rgb(84, 42, 0) ridge;
+    font: bold 20px arial;
+    color:rgb(0, 0, 0);  
+}
+
+/* استایل دادن به بخش شماره تلفن خود را وارد کنید!  */
+
+#footer-2 [type="number"] {
+    padding: 8px;
+    margin: 10px auto;
+    margin-top: 10px;
+    background-color: rgb(231, 158, 49) ;
+    border: 7px rgb(84, 42, 0) ridge;
+    font: bold 20px arial;
+    color:rgb(0, 0, 0);  
+}
+
+/* استایل دادن به بخش توضیحات */
+
+textarea{
+    padding: 20px;
+    margin: 10px auto;
+    margin-top: 10px;
+    background-color: rgb(231, 158, 49) ;
+    border: 7px rgb(84, 42, 0) ridge;
+    font: bold 20px arial;
+    color:rgb(0, 0, 0);   
+}
+
+textarea:hover{
+    color:azure;
+}
+
+/* استایل دادن دبه بخش کدام خدمات رو نیاز دارین و */
+
+#footer-5{
+    border: 12px rgb(84, 42, 0) ridge ;
+    width: 300px;
+    height: 80px;
+    margin: 30px auto;
+}
